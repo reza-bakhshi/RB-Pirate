@@ -35,8 +35,8 @@ Firmware determines which protocol modes and tools are available. RF, infrared, 
     <th width="50%">Bottom</th>
   </tr>
   <tr>
-    <td><img src="img/top.png" alt="Top side of the RB-Pirate PCB"></td>
-    <td><img src="img/bottom.png" alt="Bottom side of the RB-Pirate PCB"></td>
+    <td><img src="img/rb-pirate-m2-top.png" alt="Top side of the RB-Pirate PCB with M2 mounting holes"></td>
+    <td><img src="img/rb-pirate-m2-bottom.png" alt="Bottom side of the RB-Pirate PCB with M2 mounting holes"></td>
   </tr>
 </table>
 
