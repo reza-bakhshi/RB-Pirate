@@ -3971,7 +3971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e997dcc")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 39.37 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4032,7 +4032,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -4152,7 +4152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e9f14b0")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR047"
 			(at 90.17 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4213,7 +4213,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR048")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -4440,7 +4440,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ea0ce1d")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR054"
 			(at 172.72 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4500,7 +4500,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR056")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -4721,7 +4721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eb85c8d")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 33.02 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4782,7 +4782,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -4902,7 +4902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eb8886a")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 34.29 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4963,7 +4963,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -5287,7 +5287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eb95f7e")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR046"
 			(at 68.58 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5347,7 +5347,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR047")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -5772,7 +5772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f479e7a")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR044"
 			(at 45.72 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5832,7 +5832,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR045")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -6152,7 +6152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f47e4d2")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR045"
 			(at 60.96 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6212,7 +6212,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR046")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -6229,7 +6229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f47ec09")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR039"
 			(at 26.67 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6289,7 +6289,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR040")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -6385,7 +6385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f48c546")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR051"
 			(at 127 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -6445,7 +6445,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR053")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -6462,7 +6462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f48e0cf")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 117.856 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6546,7 +6546,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -6563,7 +6563,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f48e9c2")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR050"
 			(at 123.19 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6623,7 +6623,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR052")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -6640,7 +6640,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f51b312")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 45.72 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -6700,7 +6700,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -6717,7 +6717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f51baa6")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 21.59 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -6777,7 +6777,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -7000,7 +7000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000613048e6")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR052"
 			(at 129.54 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7060,7 +7060,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR054")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -7283,7 +7283,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006132ea4d")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR049"
 			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7343,7 +7343,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR051")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -7863,7 +7863,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006135fb1e")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR053"
 			(at 165.1 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7923,7 +7923,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR055")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -8598,7 +8598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000063933467")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR058"
 			(at 243.84 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8658,7 +8658,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR060")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -8675,7 +8675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006393806b")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR057"
 			(at 243.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -8735,7 +8735,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR059")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -8752,7 +8752,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006393915d")
-		(property "Reference" "C22"
+		(property "Reference" "C21"
 			(at 237.49 27.2034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8836,7 +8836,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "C22")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -8853,7 +8853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006393a501")
-		(property "Reference" "C23"
+		(property "Reference" "C22"
 			(at 251.46 27.2034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8937,7 +8937,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "C23")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -8954,7 +8954,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006393c46b")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR059"
 			(at 254 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9014,7 +9014,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR061")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -9031,7 +9031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006393caf2")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR056"
 			(at 234.95 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9091,7 +9091,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR058")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -9108,7 +9108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006394e5a3")
-		(property "Reference" "C21"
+		(property "Reference" "C20"
 			(at 224.79 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9172,7 +9172,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "C21")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -9268,7 +9268,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000639588a1")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR055"
 			(at 232.41 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9328,7 +9328,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR057")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -9505,7 +9505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000063968826")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR048"
 			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -9565,7 +9565,7 @@
 		(instances
 			(project "RB-Pirate"
 				(path "/1f56410a-eaac-4444-b0f7-cfd3531e22ac/00000000-0000-0000-0000-00005f46fad3"
-					(reference "#PWR049")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
